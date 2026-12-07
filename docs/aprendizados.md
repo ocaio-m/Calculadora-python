@@ -1,0 +1,99 @@
+# Aprendizados — Calculadora Python
+
+Este documento registra os conceitos estudados durante o desenvolvimento do projeto, incluindo exemplos, particularidades da linguagem e aprendizados obtidos através de erros e correções.
+
+## 01 — Entrada e saída de dados
+
+### Conceitos estudados
+
+- `print()`: exibição de informações.
+- `input()`: entrada de informações.
+- Variáveis: armazenamento de valores.
+
+### Exemplo
+
+```python
+nome = input("Digite seu nome:")
+print("Olá,", nome)
+```
+
+### Aprendizado
+
+A função `input()` retorna valores do tipo `str`, independentemente de o usuário digitar números ou letras.
+
+## 02 — Conversão de tipos e operadores aritméticos
+
+### Conceitos estudados
+
+- `int()`: conversão para números inteiros.
+- `float()`: conversão para números decimais.
+- Operadores aritméticos: `+`, `-`, `*` e `/`.
+
+### Exemplo
+
+```python
+numero1 = input("Digite o primeiro número:")
+numero2 = input("Digite o segundo número:")
+
+resultado = int(numero1) + int(numero2)
+
+print("Resultado:", resultado)
+```
+
+### Aprendizado
+
+É necessário converter as entradas para tipos numéricos antes de realizar operações aritméticas.
+
+## 03 — Estruturas condicionais
+
+### Conceitos estudados
+
+- `if`
+- `elif`
+- `else`
+- Operadores de comparação.
+- Indentação.
+
+### Exemplo
+
+```python
+idade = int(input("Digite sua idade:"))
+
+if idade <= 12:
+    print("Você é criança")
+elif idade <= 17:
+    print("Você é adolescente")
+else:
+    print("Você é adulto")
+```
+
+### Aprendizado
+
+Python utiliza indentação para delimitar blocos de código, diferentemente de linguagens que utilizam chaves.
+
+## 04 — Laços de repetição
+
+### Conceitos estudados
+
+- `while`
+- `while True`
+- `for`
+- `range()`
+- `break`
+- `continue`
+
+### Exemplo
+
+```python
+while True:
+    opcao = input("Deseja sair? s/n: ")
+
+    if opcao == "s":
+        break
+```
+
+### Aprendizado
+
+O `while True` permite manter um programa em execução contínua, enquanto o `break` permite interromper o laço quando determinada condição é atendida.
+
+Na calculadora, essa estrutura permite realizar várias operações sem reiniciar o programa.
