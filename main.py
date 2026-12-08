@@ -50,45 +50,92 @@
 
 #Laços de repetição -  Antes correção {
 
-while True:
-    print("Calculadora ativa")
+# while True:
+#     print("Calculadora ativa")
 
-    operacao = input ("Qual operação deseja realizar?")
+#     operacao = input ("Qual operação deseja realizar?")
 
-    if operacao == "Adição":
-        numero1 =  input("Adicione o primeiro numero:")
-        numero2 =  input("Adicione o segundo numero:")
+#     if operacao == "Adição":
+#         numero1 =  input("Adicione o primeiro numero:")
+#         numero2 =  input("Adicione o segundo numero:")
 
-        resultado = int(numero1) + int(numero2)
+#         resultado = int(numero1) + int(numero2)
 
-        print("Resultado:", resultado)
-    elif operacao == "Subtração":
-        numero1 =  input("Adicione o primeiro numero:")
-        numero2 =  input("Adicione o segundo numero:")
+#         print("Resultado:", resultado)
+#     elif operacao == "Subtração":
+#         numero1 =  input("Adicione o primeiro numero:")
+#         numero2 =  input("Adicione o segundo numero:")
 
-        resultado = int(numero1) - int(numero2)
+#         resultado = int(numero1) - int(numero2)
 
-        print("Resultado:", resultado)
-    elif operacao == "Multiplicação":
-        numero1 =  input("Adicione o primeiro numero:")
-        numero2 =  input("Adicione o segundo numero:")
+#         print("Resultado:", resultado)
+#     elif operacao == "Multiplicação":
+#         numero1 =  input("Adicione o primeiro numero:")
+#         numero2 =  input("Adicione o segundo numero:")
 
-        resultado = int(numero1) * int(numero2)
+#         resultado = int(numero1) * int(numero2)
 
-        print("Resultado:", resultado)
-    elif operacao == "Divisão":
-        numero1 =  input("Adicione o primeiro numero:")
-        numero2 =  input("Adicione o segundo numero:")
+#         print("Resultado:", resultado)
+#     elif operacao == "Divisão":
+#         numero1 =  input("Adicione o primeiro numero:")
+#         numero2 =  input("Adicione o segundo numero:")
 
-        resultado = int(numero1) / int(numero2)
+#         resultado = int(numero1) / int(numero2)
 
-        print = ("Resultado:", resultado)
-    else:
-        print("Operação invalida")
+#         print"Resultado:", resultado)
+#     else:
+#         print("Operação invalida")
     
-    opcao = input ("Deseja sair? s/n")
+#     opcao = input ("Deseja sair? s/n")
 
-    if opcao == "s":
+#     if opcao == "s":
+#         print("Programa encerrado")
+#         break
+
+
+#Exercício - Conversão de tipos e números decimais
+while True:
+    print("Calculadora Python")
+    print("1 - Adição")
+    print("2 - Subtração")
+    print("3 - Multiplicação")
+    print("4 - Divisão")
+    print("0 - Sair")
+
+    operacao = input("Escolha a operação desejada: ")
+
+    if operacao == "1":
+        numero1 = float(input("Digite o primeiro número: "))
+        numero2 = float(input("Digite o segundo número: "))
+
+        resultado = numero1 + numero2
+
+        print("Resultado:", resultado)
+    elif operacao == "2":
+        numero1 = float(input("Digite o primeiro número: "))
+        numero2 = float(input("Digite o segundo número: "))
+
+        resultado = numero1 - numero2
+
+        print("Resultado:", resultado)
+    elif operacao == "3":
+        numero1 = float(input("Digite o primeiro número: "))
+        numero2 = float(input("Digite o segundo número: "))
+
+        resultado = numero1 * numero2
+
+        print("Resultado:", resultado)
+    elif operacao == "4":
+        numero1 = float(input("Digite o primeiro número: "))
+        numero2 = float(input("Digite o segundo número: "))
+
+        resultado = numero1 / numero2
+
+        print("Resultado:", resultado)
+    elif operacao == "0":
         print("Programa encerrado")
         break
-    
+    else:
+        print("Operação inválida")
+
+        

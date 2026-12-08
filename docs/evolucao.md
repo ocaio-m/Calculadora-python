@@ -28,5 +28,5 @@ Objetivos:
 - Corrigir a exibição do resultado da divisão.
 - Implementar um menu numérico.
 - Permitir operações com números decimais.
-- Tratar divisão por zero.
-- Validar entradas do usuário.
+
+

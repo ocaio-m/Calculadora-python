@@ -97,3 +97,17 @@ while True:
 O `while True` permite manter um programa em execução contínua, enquanto o `break` permite interromper o laço quando determinada condição é atendida.
 
 Na calculadora, essa estrutura permite realizar várias operações sem reiniciar o programa.
+
+## 05 -  Conversão de tipos e números decimais
+
+### Conceitos estudados
+- `float(input[...])`
+
+### Exemplo
+```python
+     
+     numero1 = float(input("Digite o primeiro número:"))
+```
+
+### Aprendizado
+    O `int` tranforma o o texto do `input` para número, porém, para número inteiro, já o float transforma qualquer tipo de número, inclusive decimal, e pra simplificar, não precisamos colocar o float em cada resultado, para traduzir, podemos adicionar ele pra traduzir direamente do input.
