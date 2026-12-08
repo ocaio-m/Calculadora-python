@@ -110,4 +110,44 @@ Na calculadora, essa estrutura permite realizar várias operações sem reinicia
 ```
 
 ### Aprendizado
-    O `int` tranforma o o texto do `input` para número, porém, para número inteiro, já o float transforma qualquer tipo de número, inclusive decimal, e pra simplificar, não precisamos colocar o float em cada resultado, para traduzir, podemos adicionar ele pra traduzir direamente do input.
+
+O `int` tranforma o o texto do `input` para número, porém, para número inteiro, já o float transforma qualquer tipo de número, inclusive decimal, e pra simplificar, não precisamos colocar o float em cada resultado, para traduzir, podemos adicionar ele pra traduzir direamente do input.
+
+## Etapa 06 - Divisão por 0 
+
+### Problema
+
+Ao tentar fazer uma divisão por 0, o sistema retorna erro, pois não é possivel fazer divisão por 0.
+    PS C:\Users\caio.pmartins_no3\Desktop\Calculadora python> python main.py
+        Calculadora Python
+        1 - Adição
+        2 - Subtração
+        3 - Multiplicação
+        4 - Divisão
+        0 - Sair
+        Escolha a operação desejada: 4
+        Digite o primeiro número: 10
+        Digite o segundo número: 0
+        Traceback (most recent call last):
+        File "C:\Users\caio.pmartins_no3\Desktop\Calculadora python\main.py", line 132, in <module>
+            resultado = numero1 / numero2
+                        ~~~~~~~~^~~~~~~~~
+        <span style="color: red;">ZeroDivisionError: division by zero</span>
+    PS C:\Users\caio.pmartins_no3\Desktop\Calculadora python> 
+
+### Conceitos Estudados
+- `if`
+- `elif`
+- `continue`
+### Exemplo
+```python
+
+    elif operacao == "4":
+        numero1 = float(input("Digite o primeiro número: "))
+        numero2 = float(input("Digite o segundo número: "))
+        if numero2 == 0:
+            print("Erro: Divisão por zero não é permitida.")
+            continue
+``` 
+### Aprendizado
+Não é possivel fazer divisão por 0, então para o sistema não retornar erro, adicionei um `if` dentro, nesse caso no `elif`, mas poderia colocar dentro de outro `if` também, onde adicionei uma condição que se o `numero2` fosse 0, retornaria um erro que a divisão não é permitida, e após isso, adicionei um `continue`, invés de um `else`, pois ele faz com que a operação "reinicie", e volte para o `while`.

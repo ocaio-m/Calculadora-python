@@ -30,3 +30,10 @@ Objetivos:
 - Permitir operações com números decimais.
 
 
+## Etapa 05 - Divisão por 0
+
+Objetivos:
+
+- Mensagem de erro para divisão por 0
+- Não interrupção de comando ao selecionar 0
+

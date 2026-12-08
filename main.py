@@ -94,6 +94,51 @@
 
 
 #Exercício - Conversão de tipos e números decimais
+# while True:
+#     print("Calculadora Python")
+#     print("1 - Adição")
+#     print("2 - Subtração")
+#     print("3 - Multiplicação")
+#     print("4 - Divisão")
+#     print("0 - Sair")
+
+#     operacao = input("Escolha a operação desejada: ")
+
+#     if operacao == "1":
+#         numero1 = float(input("Digite o primeiro número: "))
+#         numero2 = float(input("Digite o segundo número: "))
+
+#         resultado = numero1 + numero2
+
+#         print("Resultado:", resultado)
+#     elif operacao == "2":
+#         numero1 = float(input("Digite o primeiro número: "))
+#         numero2 = float(input("Digite o segundo número: "))
+
+#         resultado = numero1 - numero2
+
+#         print("Resultado:", resultado)
+#     elif operacao == "3":
+#         numero1 = float(input("Digite o primeiro número: "))
+#         numero2 = float(input("Digite o segundo número: "))
+
+#         resultado = numero1 * numero2
+
+#         print("Resultado:", resultado)
+#     elif operacao == "4":
+#         numero1 = float(input("Digite o primeiro número: "))
+#         numero2 = float(input("Digite o segundo número: "))
+
+#         resultado = numero1 / numero2
+
+#         print("Resultado:", resultado)
+#     elif operacao == "0":
+#         print("Programa encerrado")
+#         break
+#     else:
+#         print("Operação inválida")
+
+#Exericio Divisão por zero
 while True:
     print("Calculadora Python")
     print("1 - Adição")
@@ -128,6 +173,9 @@ while True:
     elif operacao == "4":
         numero1 = float(input("Digite o primeiro número: "))
         numero2 = float(input("Digite o segundo número: "))
+        if numero2 == 0:
+            print("Erro: Divisão por zero não é permitida.")
+            continue
 
         resultado = numero1 / numero2
 
@@ -136,6 +184,4 @@ while True:
         print("Programa encerrado")
         break
     else:
-        print("Operação inválida")
-
-        
+        print("Operação inválida")        
